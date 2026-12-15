@@ -4309,6 +4309,9 @@ class DataArray(
         --------
         DataArray.to_pandas
         DataArray.to_series
+
+        :ref:`pandas`
+            User guide on converting between xarray and pandas objects.
         """
         if name is None:
             name = self.name
